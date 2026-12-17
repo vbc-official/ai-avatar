@@ -1,6 +1,6 @@
-# AI Avatar (`AI-35`)
+# AI Avatar
 
-> **Tạo ảnh đại diện theo phong cách đã chọn.** — Dành cho **Người dùng mạng xã hội** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Trending, Design, Lifestyle`
+> **Tạo ảnh đại diện theo phong cách đã chọn.** - Dành cho **Người dùng mạng xã hội** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Trending, Design, Lifestyle`
 
 Tạo ảnh đại diện theo phong cách đã chọn.
 
@@ -15,12 +15,16 @@ Tạo ảnh đại diện theo phong cách đã chọn.
 
 ## Quy trình thực hiện (Workflow)
 
-1. Khai thác ngữ cảnh & thực thi theo chuẩn `AI Avatar`.
+1. Phân tích mỏ neo nhận diện (Identity Anchors)
+2. Định hình hệ thống phong cách (Style Taxonomy)
+3. Thiết kế khung an toàn cắt tròn (Circular Crop Safe-Zone)
+4. Biên soạn Prompt & Negative Prompt
+5. Xử lý lỗi thường gặp (Troubleshooting)
 
 ## Tài liệu bên trong
 
-- [skills/ai-avatar/SKILL.md](./skills/ai-avatar/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-avatar/references/templates.md](./skills/ai-avatar/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-avatar/SKILL.md](./skills/ai-avatar/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-avatar/references/templates.md](./skills/ai-avatar/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -42,5 +46,5 @@ Chép thư mục `skills/ai-avatar/` vào thư mục skills tương ứng (`~/.g
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

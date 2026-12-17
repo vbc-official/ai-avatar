@@ -41,12 +41,12 @@ Kỹ năng thiết kế và sinh bộ prompt/quy trình tạo ảnh đại diệ
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
 
 ### Bước 1: Phân tích mỏ neo nhận diện (Identity Anchors)
-- Trích xuất 5–7 đặc điểm bất biến từ ảnh gốc:
+- Trích xuất 5-7 đặc điểm bất biến từ ảnh gốc:
   - Dáng khuôn mặt (trái xoan, vuông, tròn, V-line) và tông da.
   - Kiểu tóc, độ dài, màu tóc, kiểu mái (mái thưa, rẽ ngôi, undercut).
   - Dáng mắt, chân mày, sống mũi và biểu cảm đặc trưng (cười mỉm, lạnh lùng).
   - Phụ kiện/dấu hiệu riêng: kính cận (gọng tròn/vuông/mảnh), khuyên tai, nốt ruồi, râu.
-- Khóa tỷ lệ khoảng cách mắt–mũi–miệng để tránh hiện tượng "mặt AI đại trà" (generic AI face).
+- Khóa tỷ lệ khoảng cách mắt-mũi-miệng để tránh hiện tượng "mặt AI đại trà" (generic AI face).
 
 ### Bước 2: Định hình hệ thống phong cách (Style Taxonomy)
 Áp dụng đúng từ khóa kỹ thuật cho từng trường phái:
@@ -59,19 +59,19 @@ Kỹ năng thiết kế và sinh bộ prompt/quy trình tạo ảnh đại diệ
 
 ### Bước 3: Thiết kế khung an toàn cắt tròn (Circular Crop Safe-Zone)
 - Đặt tỷ lệ khung hình chuẩn `1:1` (tối thiểu `1024x1024 px`).
-- Áp dụng quy tắc **Safe-Zone 70%**: toàn bộ đầu, tóc phồng và vai trên nằm gọn trong vòng tròn tâm chiếm 65–70% chiều rộng khung hình; chừa lề trên ít nhất 12–15% để không bị cắt mất chỏm tóc trên Facebook/Zalo/TikTok/Discord.
+- Áp dụng quy tắc **Safe-Zone 70%**: toàn bộ đầu, tóc phồng và vai trên nằm gọn trong vòng tròn tâm chiếm 65-70% chiều rộng khung hình; chừa lề trên ít nhất 12-15% để không bị cắt mất chỏm tóc trên Facebook/Zalo/TikTok/Discord.
 - Tham chiếu kích thước hiển thị thực tế:
 
 | Nền tảng | Tỷ lệ tải lên | Kích thước hiển thị chính | Lưu ý Safe-Zone |
 | :--- | :---: | :--- | :--- |
 | **Facebook / Zalo** | `1:1` | `170x170 px` (desktop), `40x40 px` (chat) | Chừa lề trên 15%, tránh chi tiết rườm rà ở 4 góc |
-| **TikTok** | `1:1` | `200x200 px` (profile), `48x48 px` (feed) | Cần độ tương phản nền–tóc cao để nổi bật trên nền tối |
+| **TikTok** | `1:1` | `200x200 px` (profile), `48x48 px` (feed) | Cần độ tương phản nền-tóc cao để nổi bật trên nền tối |
 | **Discord** | `1:1` | `128x128 px` (profile), `32x32 px` (server) | Góc dưới phải hay bị che bởi chấm trạng thái online |
 
 ### Bước 4: Biên soạn Prompt & Negative Prompt
 - Ghép cấu trúc: `[Subject + Identity Anchors] + [Style Taxonomy Keywords] + [Lighting & Color Palette] + [Composition & Circular Safe-Zone] + [Quality Tags]`.
 - Kèm `Negative Prompt` loại bỏ: đa ngón tay, mắt lệch, da nhựa quá đà (trừ 3D Pixar), chữ chìm/watermark, cắt xén đỉnh đầu, hậu cảnh rối.
-- Khi dùng Image-to-Image (Midjourney `--cref` / Stable Diffusion IP-Adapter / Gemini), giữ trọng số nhận diện ở mức `0.6–0.75` để vừa giữ nét thật vừa ăn nhập phong cách.
+- Khi dùng Image-to-Image (Midjourney `--cref` / Stable Diffusion IP-Adapter / Gemini), giữ trọng số nhận diện ở mức `0.6-0.75` để vừa giữ nét thật vừa ăn nhập phong cách.
 
 ### Xử lý lỗi thường gặp (Troubleshooting)
 | Lỗi thường gặp | Nguyên nhân | Cách khắc phục nhanh |
@@ -84,7 +84,7 @@ Kỹ năng thiết kế và sinh bộ prompt/quy trình tạo ảnh đại diệ
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
 1. **Tóm tắt phân tích nhận diện:** Liệt kê các mỏ neo khuôn mặt đã khóa và thông số nền tảng (tỷ lệ, safe-zone).
-2. **Bộ Prompt hoàn chỉnh (2–3 biến thể):**
+2. **Bộ Prompt hoàn chỉnh (2-3 biến thể):**
    - Biến thể 1: Phong cách chính người dùng chọn (hoặc mặc định 3D Pixar).
    - Biến thể 2: Phong cách tương phản gợi ý (ví dụ: Anime hoặc Cyberpunk).
    - Kèm thông số khuyến nghị (`--ar 1:1`, Stylize/CFG, Image Weight).
@@ -94,11 +94,11 @@ Kỹ năng thiết kế và sinh bộ prompt/quy trình tạo ảnh đại diệ
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
 
 - [ ] **Giữ nét nhận diện:** Ít nhất 4 đặc điểm cá nhân (tóc, mắt, kính, dáng mặt) được mô tả tường minh trong prompt.
-- [ ] **An toàn khung tròn:** Chủ thể nằm ở chính giữa, chừa đủ headroom 12–15%, không bị cắt trán/cằm khi áp mặt nạ tròn `1:1`.
+- [ ] **An toàn khung tròn:** Chủ thể nằm ở chính giữa, chừa đủ headroom 12-15%, không bị cắt trán/cằm khi áp mặt nạ tròn `1:1`.
 - [ ] **Độ rõ ở kích thước nhỏ:** Khi thu nhỏ về `64x64 px` (icon bình luận/chat), khuôn mặt và tương phản nền vẫn tách bạch.
 - [ ] **Sẵn sàng sử dụng:** Có đủ Prompt chính, Negative Prompt và thông số tỷ lệ; tuân thủ mẫu tại [references/templates.md](./references/templates.md).
 
 ### Tham số công cụ gợi ý (Tooling Parameters)
-- **Midjourney:** Dùng `--ar 1:1`, `--stylize 150–250`, kết hợp `--cref [URL ảnh gốc] --cw 70`.
-- **Stable Diffusion / Flux:** Dùng IP-Adapter FaceID (`weight 0.65–0.75`), `CFG 5.5–7.0`, độ phân giải `1024x1024`.
+- **Midjourney:** Dùng `--ar 1:1`, `--stylize 150-250`, kết hợp `--cref [URL ảnh gốc] --cw 70`.
+- **Stable Diffusion / Flux:** Dùng IP-Adapter FaceID (`weight 0.65-0.75`), `CFG 5.5-7.0`, độ phân giải `1024x1024`.
 - **Gemini / ChatGPT Image:** Đính kèm ảnh gốc và yêu cầu giữ nguyên ngũ quan, chỉ chuyển đổi phong cách nghệ thuật.

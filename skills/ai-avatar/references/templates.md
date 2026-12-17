@@ -1,4 +1,4 @@
-# AI Avatar — Templates & Worked Example
+# AI Avatar - Templates & Worked Example
 
 Tài liệu cung cấp các mẫu prompt sẵn dùng (copy-ready) và ví dụ minh họa hoàn chỉnh cho kỹ năng **AI Avatar**.
 
