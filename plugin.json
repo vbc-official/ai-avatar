@@ -1,6 +1,6 @@
 {
   "name": "ai-avatar",
-  "displayName": "AI Avatar - Tạo ảnh đại diện theo phong cách đã chọn",
+  "displayName": "AI Avatar - Generate custom profile avatars in chosen styles | Tạo ảnh đại diện theo phong cách đã chọn",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-avatar",
   "homepage": "https://github.com/vbc-official/ai-avatar",
-  "description": "Tạo ảnh đại diện theo phong cách đã chọn. Dành cho Người dùng mạng xã hội.",
+  "description": "Generate custom profile avatars in chosen styles. Tạo ảnh đại diện theo phong cách đã chọn. Target: Social Users / Người dùng mạng xã hội.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng muốn chuyển ảnh selfie/chân dung thật sang phong cách nghệ thuật: Anime, 3D Pixar, Cyberpunk, Chibi, Watercolor (Màu nước) hoặc Oil Painting (Sơn dầu)",

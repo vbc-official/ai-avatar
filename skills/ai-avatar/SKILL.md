@@ -17,6 +17,8 @@ metadata:
 
 # AI Avatar
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng thiết kế và sinh bộ prompt/quy trình tạo ảnh đại diện (avatar) mang dấu ấn cá nhân từ ảnh chân dung gốc, đảm bảo giữ lại đặc trưng khuôn mặt (identity anchors) và bố cục an toàn cho khung cắt tròn trên Facebook, Zalo, TikTok, Discord.
 
 ## Khi nào kích hoạt (When to Use)
