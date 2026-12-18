@@ -1,7 +1,7 @@
 ---
 name: ai-avatar
 description: >-
-  Use when applying AI Avatar: Tạo ảnh đại diện (avatar) cá nhân hóa theo phong cách nghệ thuật đã chọn, giữ vững nhận diện khuôn mặt và tối ưu khung cắt tròn cho mạng xã hội.
+  Use when you need to generate custom profile avatars in chosen styles | Kích hoạt khi cần tạo ảnh đại diện theo phong cách đã chọn.
 ---
 
 # AI Avatar

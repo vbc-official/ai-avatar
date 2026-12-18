@@ -55,6 +55,14 @@ Copy `skills/ai-avatar/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, o
 - *"Người dùng cần tạo avatar đồng bộ thương hiệu cá nhân cho nhiều nền tảng mạng xã hội hoặc avatar theo mùa/sự kiện (Tết, Noel, sinh nhật)"*
 - *"Người dùng gặp lỗi ảnh AI bị "biến dạng mặt", mất nét riêng hoặc bị cắt mất đỉnh đầu/cằm khi tải lên khung tròn"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Generate custom profile avatars in chosen styles
+- **Target Audience:** Social Users
+- **Operating Manual:** See [skills/ai-avatar/SKILL.md](./skills/ai-avatar/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-avatar to generate custom profile avatars in chosen styles."*
+
 ---
 
 ## License / Giấy phép
