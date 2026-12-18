@@ -1,18 +1,7 @@
 ---
 name: ai-avatar
-description: "Tạo ảnh đại diện (avatar) cá nhân hóa theo phong cách nghệ thuật đã chọn, giữ vững nhận diện khuôn mặt và tối ưu khung cắt tròn cho mạng xã hội."
-metadata:
-  code: "AI-35"
-  title: "AI Avatar"
-  group: "Dễ lan truyền"
-  priority: null
-  score: null
-  target_users: "Người dùng mạng xã hội"
-  menu_categories:
-    - "Trending"
-    - "Design"
-    - "Lifestyle"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Avatar: Tạo ảnh đại diện (avatar) cá nhân hóa theo phong cách nghệ thuật đã chọn, giữ vững nhận diện khuôn mặt và tối ưu khung cắt tròn cho mạng xã hội.
 ---
 
 # AI Avatar
